@@ -1,0 +1,17 @@
+{
+  "name": "ai-assignment",
+  "version": "1.0.0",
+  "description": "A*, SAT, CSP and metaheuristics in plain JavaScript",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "task1": "node task1-blocked-nqueens/index.js",
+    "task1:benchmark": "node task1-blocked-nqueens/benchmark.js",
+    "task2": "node task2-sat-seating/index.js",
+    "task3": "node task3-killer-sudoku/index.js",
+    "task4": "node task4-torso-decomposition/index.js",
+    "task4:benchmark": "npm run task4 -- easy 5000 5 && npm run task4 -- medium 2000 5 && npm run task4 -- hard 400 5",
+    "test": "node --test"
+  }
+}

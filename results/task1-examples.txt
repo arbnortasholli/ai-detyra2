@@ -1,0 +1,13 @@
+
+=== Example from the reference website (n = 4) ===
+SOLVED: expanded 4, generated 7, 0.4 ms
+# . Q .
+Q # . .
+. . . Q
+. Q # .
+queen(1,3). queen(2,1). queen(3,4). queen(4,2).
+Cost: 4. Valid: true
+
+=== Unsolvable example (n = 4) ===
+UNSOLVABLE: expanded 3, generated 7, 0.1 ms
+No valid placement exists for this instance.

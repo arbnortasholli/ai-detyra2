@@ -1,0 +1,30 @@
+
+Graph "easy" (small-graph): 1357 vertices, 5000 evaluations per run, 5 runs
+┌──────────────────────────────┬────────────┬───────────────┬─────────────┬────────────┬──────────────────┬───────┐
+│ (index)                      │ best score │ average score │ % of leader │ iterations │ time per run (s) │ valid │
+├──────────────────────────────┼────────────┼───────────────┼─────────────┼────────────┼──────────────────┼───────┤
+│ greedy min-degree (baseline) │ 1814518    │ 1814518       │ 99.16       │ 1          │ 0.01             │ true  │
+│ simulated annealing          │ 1825458    │ 1822724       │ 99.76       │ 5000       │ 8.04             │ true  │
+│ genetic algorithm            │ 1823667    │ 1823218       │ 99.66       │ 5000       │ 7.81             │ true  │
+└──────────────────────────────┴────────────┴───────────────┴─────────────┴────────────┴──────────────────┴───────┘
+Best solution (20 decision vectors) saved to results/torso-small-graph.json
+
+Graph "medium" (medium-graph): 1399 vertices, 2000 evaluations per run, 5 runs
+┌──────────────────────────────┬────────────┬───────────────┬─────────────┬────────────┬──────────────────┬───────┐
+│ (index)                      │ best score │ average score │ % of leader │ iterations │ time per run (s) │ valid │
+├──────────────────────────────┼────────────┼───────────────┼─────────────┼────────────┼──────────────────┼───────┤
+│ greedy min-degree (baseline) │ 1604120    │ 1604120       │ 91.92       │ 1          │ 0.01             │ true  │
+│ simulated annealing          │ 1629185    │ 1619739       │ 93.36       │ 2000       │ 15.53            │ true  │
+│ genetic algorithm            │ 1635894    │ 1624036       │ 93.74       │ 2000       │ 14.97            │ true  │
+└──────────────────────────────┴────────────┴───────────────┴─────────────┴────────────┴──────────────────┴───────┘
+Best solution (20 decision vectors) saved to results/torso-medium-graph.json
+
+Graph "hard" (large-graph): 2426 vertices, 400 evaluations per run, 5 runs
+┌──────────────────────────────┬────────────┬───────────────┬─────────────┬────────────┬──────────────────┬───────┐
+│ (index)                      │ best score │ average score │ % of leader │ iterations │ time per run (s) │ valid │
+├──────────────────────────────┼────────────┼───────────────┼─────────────┼────────────┼──────────────────┼───────┤
+│ greedy min-degree (baseline) │ 4793652    │ 4793652       │ 87.27       │ 1          │ 0.05             │ true  │
+│ simulated annealing          │ 4824608    │ 4810961       │ 87.83       │ 400        │ 15.29            │ true  │
+│ genetic algorithm            │ 4863993    │ 4830248       │ 88.55       │ 400        │ 14.89            │ true  │
+└──────────────────────────────┴────────────┴───────────────┴─────────────┴────────────┴──────────────────┴───────┘
+Best solution (20 decision vectors) saved to results/torso-large-graph.json
